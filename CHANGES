@@ -1,4 +1,18 @@
 3.14.99
+	control_rancid, rancid-run: allow -r to be specified multiple times to
+	collect several devices in one run, committing per-group devices
+	together - Gary T. Giesen
+
+	iosxr.pm: filter oscillating license timestamps - thezoggy@github with
+	minor syntax adjustment
+
+	jlogin: extend the initial prompt regex to not match whitespace before
+	the '>'.  This automatic banner caused issues on a newer switch:
+	"WARNING: loader version: 1.2 should be >= 2.0"
+
+	plogin: command-line option t is not expanded correctly - Emmanuel
+	Halbwachs
+
 	junos.pm: fail collection on syslog garbage in output.  Probably an
 	ugly stack trace.
 
